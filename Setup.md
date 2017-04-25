@@ -8,8 +8,18 @@
 * Server internal setup
 
 * index.html setup
-  Open up the index.html file provided in this engine in an editor. Locate the title and change 
-  it to the title you will be using.
+  Open up your index.html file an editor. Locate the title and change 
+  it to the title you will be using. Above all the other script tags and inside the body tag place the following code:
+  `        <script type="text/javascript" src="/socket.io/socket.io.js"></script>
+        <script type="text/javascript">
+        	var socket = io();
+            window.onbeforeunload = function(e) {
+            socket.disconnect();
+            };
+            window.onload = function(e) {
+   	        socket.connect('https://localhost', {secure: true});
+            };
+        </script>` 
 
 * index.js setup
   Open this file in an editor change the variables that it tells you to change.
