@@ -8,8 +8,7 @@
 * Server internal setup
 
 * index.html setup
-  Open up your index.html file an editor. Locate the title and change 
-  it to the title you will be using. Above all the other script tags and inside the body tag place the following code:
+  Open up your index.html file an editor. Above all the other script tags and inside the body tag place the following code:
   `        <script type="text/javascript" src="/socket.io/socket.io.js"></script>
         <script type="text/javascript">
         	var socket = io();
