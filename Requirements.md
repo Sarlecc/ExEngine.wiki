@@ -4,6 +4,7 @@ The list of requirements you will need:
 
 The following items and their dependancies must get placed on the server:
 1. NodeJS
+1. NPM
 1. Socket.io
 1. Express
 1. mongoskin
