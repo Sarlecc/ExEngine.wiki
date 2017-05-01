@@ -8,3 +8,4 @@ The following items and their dependancies must get placed on the server:
 1. Socket.io
 1. Express
 1. mongoskin
+1. body-parser
