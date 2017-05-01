@@ -4,7 +4,7 @@ The list of requirements you will need:
 
 The following items must get placed on the server:
 1. NodeJS
-1. NPM
+1. npm
 
 The following are installed by using the command in your project folder: `npm install`
 1. socket.io
