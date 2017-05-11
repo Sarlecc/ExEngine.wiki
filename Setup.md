@@ -23,7 +23,7 @@
         </script>` 
 
 * ### index.js setup
-  Open this file in an editor change the variables that it tells you to change.
+  Open this file in an editor change the admin variable to have your own unique user name and password.
 
 * ### Upload project folder to server place it in the root folder.
   1. Open FileZilla.
@@ -35,6 +35,14 @@
   1. Press enter on advanced options.
   1. Press Q then enter to quit (then press enter on yes).
   1. Login using root.
+  1. Type in `mongo` press enter.
+  1. Type in `use admin` press enter.
+  1. Type in `db.auth("admin", password)` Note password is the pass you made for the mongodb admin account wrap it in 
+     quotes. Press enter.
+  1. Type in `use multiplayer` press enter.
+  1. Type in `db.addUser({user: <username>, pwd: <password>, roles: ["userAdmin", "readWrite"]})` This will be the user 
+     name and pass used in the index.js file. press enter.
+  1. press ctrl c.
   1. Type in the commands pressing enter after each one and waiting till it completes:
   1. `apt-get update`
   1. `apt-get install nodejs`
