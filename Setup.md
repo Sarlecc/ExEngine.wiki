@@ -52,7 +52,7 @@
 
 * ### Create an SSL certificate using OpenSSL.
   1. while still in your project folder type in the following command:
-  1. `openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -days 365 -nodes`
+  1. `openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -days 365 -nodes` or check https://certbot.eff.org/
   1. It will prompt you for additional information, but you can just hit enter to accept the defaults.
 
 * ### Starting your first server
